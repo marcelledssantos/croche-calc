@@ -1,0 +1,65 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(39, 25, 16, 0.42);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  z-index: 20;
+}
+
+.modal {
+  width: min(440px, 100%);
+  background: #fffaf6;
+  border-radius: 28px;
+  padding: 26px;
+  box-shadow: 0 30px 90px rgba(39, 25, 16, 0.28);
+  border: 1px solid #f0dfd1;
+  text-align: center;
+
+  h2 {
+    margin: 0 0 10px;
+    color: #33251c;
+  }
+
+  p {
+    margin: 0 0 22px;
+    color: #746459;
+    line-height: 1.5;
+  }
+}
+
+.icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 14px;
+  background: linear-gradient(135deg, #c87941, #f0b46f);
+  color: #fff;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.primary, .secondary {
+  border: 0;
+  border-radius: 15px;
+  padding: 14px 16px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.primary {
+  background: #b86435;
+  color: #fff;
+}
+
+.secondary {
+  background: #f5ebe3;
+  color: #754d2d;
+}
