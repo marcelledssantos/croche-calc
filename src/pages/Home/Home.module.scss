@@ -82,3 +82,26 @@
   margin-top: 28px;
   font-size: 0.9rem;
 }
+@media (max-width: 768px) {
+  .container {
+    padding: 24px 16px;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .hero {
+    text-align: center;
+
+    h1 {
+      font-size: 2rem;
+      line-height: 2.4rem;
+    }
+
+    p {
+      font-size: 0.95rem;
+    }
+  }
+}

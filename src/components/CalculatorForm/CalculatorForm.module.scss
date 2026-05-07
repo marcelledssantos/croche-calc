@@ -102,13 +102,16 @@
   font-size: 0.84rem;
 }
 
-@media (max-width: 620px) {
-  .grid {
+@media (max-width: 768px) {
+  .form {
+    padding: 20px;
+  }
+
+  .group {
     grid-template-columns: 1fr;
   }
 
-  .card {
-    padding: 20px;
-    border-radius: 24px;
+  input {
+    font-size: 16px;
   }
 }

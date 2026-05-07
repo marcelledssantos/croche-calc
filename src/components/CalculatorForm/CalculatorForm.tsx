@@ -38,22 +38,22 @@ export function CalculatorForm({ value, onChange }: CalculatorFormProps) {
 
         <div className={styles.field}>
           <label htmlFor="threadCost">Custo com Fio (R$)</label>
-          <input id="threadCost" type="number" min="0" value={value.threadCost} onChange={(event) => updateNumber('threadCost', event.target.value)} />
+          <input id="threadCost" type="text" inputMode="decimal" min="0" value={value.threadCost} onChange={(event) => updateNumber('threadCost', event.target.value)} />
         </div>
 
         <div className={styles.field}>
           <label htmlFor="packageCost">Custo com Embalagem (R$)</label>
-          <input id="packageCost" type="number" min="0" value={value.packageCost} onChange={(event) => updateNumber('packageCost', event.target.value)} />
+          <input id="packageCost" type="text" inputMode="decimal" min="0" value={value.packageCost} onChange={(event) => updateNumber('packageCost', event.target.value)} />
         </div>
 
         <div className={styles.field}>
           <label htmlFor="productionHours">Horas de Produção</label>
-          <input id="productionHours" type="number" min="0" value={value.productionHours} onChange={(event) => updateNumber('productionHours', event.target.value)} />
+          <input id="productionHours" type="text" inputMode="decimal" min="0" value={value.productionHours} onChange={(event) => updateNumber('productionHours', event.target.value)} />
         </div>
 
         <div className={styles.field}>
           <label htmlFor="hourlyRate">Valor da Hora (R$)</label>
-          <input id="hourlyRate" type="number" min="0" value={value.hourlyRate} onChange={(event) => updateNumber('hourlyRate', event.target.value)} />
+          <input id="hourlyRate" type="text" inputMode="decimal" min="0" value={value.hourlyRate} onChange={(event) => updateNumber('hourlyRate', event.target.value)} />
         </div>
 
         <div className={styles.sliderBox}>

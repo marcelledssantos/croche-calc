@@ -8,12 +8,40 @@ html {
   scroll-behavior: smooth;
 }
 
-body {
+html,
+body,
+#root {
   margin: 0;
-  font-family: 'Inter', system-ui, sans-serif;
-  background: #fff8f1;
+  padding: 0;
+  min-height: 100%;
+  width: 100%;
+  overflow-x: hidden;
 }
 
-button, input {
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #fff8f1;
+  color: #2b2b2b;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input {
   font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+input {
+  width: 100%;
+}
+
+img {
+  max-width: 100%;
+  display: block;
 }

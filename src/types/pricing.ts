@@ -14,6 +14,5 @@ export type PricingResult = {
   totalCost: number;
   profit: number;
   finalPrice: number;
-  status: PriceStatus;
-  message: string;
+  minimumPrice: number;
 };
