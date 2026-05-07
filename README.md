@@ -19,6 +19,28 @@ O projeto foi desenvolvido com foco em:
 
 ---
 
+# Preview
+
+## Tela principal
+
+<p align="center">
+  <img src="./README-assets/home-desktop.png" width="900" />
+</p>
+
+## Continuação da interface
+
+<p align="center">
+  <img src="./README-assets/home-desktop2.png" width="900" />
+</p>
+
+## PDF gerado automaticamente
+
+<p align="center">
+  <img src="./README-assets/pdf-preview.png" width="700" />
+</p>
+
+---
+
 # Funcionalidades
 
 - Precificação automática de peças de crochê
